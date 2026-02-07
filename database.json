@@ -1,0 +1,51 @@
+{
+  "policies": [
+    { "policy_id": 1, "name": "ผู้มีรายได้น้อย", "desc": "รายได้ < 6500 ได้ 6500 บาท" },
+    { "policy_id": 2, "name": "บุคคลทั่วไป", "desc": "รายได้ 6500-50000 ได้ตามจริง ไม่เกิน 20000" },
+    { "policy_id": 3, "name": "ผู้มีรายได้สูง", "desc": "รายได้ > 50000 ได้หาร 5 ไม่เกิน 20000" }
+  ],
+  "claimants": [
+    { "citizen_id": "1100700000001", "password": "123", "first_name": "สมชาย", "last_name": "ใจดี", "income": 4500 },
+    { "citizen_id": "1200700000002", "password": "123", "first_name": "วิภา", "last_name": "รักเรียน", "income": 28000 },
+    { "citizen_id": "3100500000003", "password": "123", "first_name": "อำนวย", "last_name": "คงกระพัน", "income": 75000 },
+    { "citizen_id": "1500900000004", "password": "123", "first_name": "มานะ", "last_name": "อดทน", "income": 6200 },
+    { "citizen_id": "1100200000005", "password": "123", "first_name": "ปิติ", "last_name": "มีทรัพย์", "income": 120000 }
+  ],
+  "claims": [
+    { "claim_id": "10000001", "claimant_id": "1100700000001", "submit_date": "2026-02-01", "status": "รอตรวจสอบ" },
+    { "claim_id": "10000002", "claimant_id": "1200700000002", "submit_date": "2026-02-01", "status": "อนุมัติ" },
+    { "claim_id": "10000003", "claimant_id": "3100500000003", "submit_date": "2026-02-02", "status": "รอตรวจสอบ" },
+    { "claim_id": "10000004", "claimant_id": "1500900000004", "submit_date": "2026-02-03", "status": "ปฏิเสธ" },
+    { "claim_id": "10000005", "claimant_id": "1100200000005", "submit_date": "2026-02-03", "status": "รอตรวจสอบ" }
+  
+  
+  ,
+    { "claim_id": "10000006", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ,
+    { "claim_id": "10000007", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ,
+    { "claim_id": "10000008", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ,
+    { "claim_id": "10000009", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ,
+    { "claim_id": "10000010", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ,
+    { "claim_id": "10000011", "claimant_id": "1100700000001", "submit_date": "2569-02-07", "status": "รอตรวจสอบ" }
+  ],
+  "compensations": [
+    { "claim_id": "10000002", "amount": 20000.00 }
+ 
+  ,
+    { "claim_id": "10000006", "amount": 14000.00 }
+  ,
+    { "claim_id": "10000007", "amount": 6500.00 }
+  ,
+    { "claim_id": "10000008", "amount": 14000.00 }
+  ,
+    { "claim_id": "10000009", "amount": 6500.00 }
+  ,
+    { "claim_id": "10000010", "amount": 14000.00 }
+  ,
+    { "claim_id": "10000011", "amount": 20000.00 }
+  ]
+}
